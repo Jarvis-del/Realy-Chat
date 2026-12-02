@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --c-bg: 245 246 247; /* #F5F6F7 */
+  --c-surface: 255 255 255;
+  --c-primary: 52 58 64; /* #343A40 */
+  --c-accent: 169 176 184; /* #A9B0B8 */
+  --c-text: 52 58 64;
+}
+
+.dark {
+  color-scheme: dark;
+  --c-bg: 13 15 17; /* #0D0F11 */
+  --c-surface: 24 27 31; /* #181B1F */
+  --c-primary: 169 176 184; /* #A9B0B8 */
+  --c-accent: 96 104 113; /* #606871 */
+  --c-text: 245 246 247; /* #F5F6F7 */
+}
+
+body {
+  @apply bg-bg text-cream font-sans antialiased;
+}
+
+.input {
+  @apply w-full bg-surface border border-cream/10 rounded-2xl py-3 px-4 text-cream placeholder-cream/40
+  focus:outline-none focus:border-sage;
+}
+
+.auth-input-label {
+  @apply block text-sm text-cream/70 mb-1.5 ml-1;
+}
+
+.auth-btn {
+  @apply w-full bg-sage text-bg rounded-full py-3.5 font-medium hover:bg-sage/90
+  focus:outline-none focus-visible:ring-2 focus-visible:ring-sage/40 disabled:opacity-60;
+}
+
+.auth-link {
+  @apply text-sage underline underline-offset-4 decoration-sage/30 hover:decoration-sage text-sm;
+}
+
+.font-display {
+  @apply font-semibold tracking-tight;
+}
